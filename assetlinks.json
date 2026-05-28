@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.lovable.gate_key_per.twa",
+        "sha256_cert_fingerprints": ["86:5B:AD:58:47:89:18:75:BD:AC:4D:C6:C6:FC:3F:CC:EB:F3:7E:B3:D7:18:13:95:57:3E:5B:27:65:09:D6:1C"]
+      }
+    }]
